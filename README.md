@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on: some personal projects to enhance my skills and knowledge on frontend development and APIs<br><br>👯 I’m looking to collaborate on:any projects related to my personal projects <br><br>🤝 I’m looking for help with:finding new tools that can provide more help<br><br>🌱 I’m currently learning:figma,wordpress and react<br><br>💬 Ask me about:anything that can challenge me into getting more skills and experience<br><br>⚡ Fun fact:my academic major is not related to this line of work so my pressence here is all by enthusiast
+🔭 I’m currently working on: some personal projects to enhance my skills and knowledge on frontend development and APIs<br><br>👯 I’m looking to collaborate on:any projects related to my personal projects <br><br>🤝 I’m looking for help with:finding new tools that can provide more help<br><br>🌱 I’m currently learning:AI models,tools and promp engineering<br><br>💬 Ask me about:anything that can challenge me into getting more skills and experience<br><br>⚡ Fun fact:my academic major is not related to this line of work so my pressence here is all by enthusiast
 
 
 # 💻 Tech Stack:
